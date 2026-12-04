@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <title>NEXORA AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">N</div><div><b>NEXORA</b><small>AI WORKSPACE</small></div></div>
+      <button class="new-chat" id="newChat">＋ New chat</button>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active" data-view="chat">◈ <span>AI Chat</span></button>
+      <button class="nav-item" data-view="image">▧ <span>Image Studio</span></button>
+      <div class="side-label">PREFERENCES</div>
+      <div class="side-note">Your ideas, amplified.</div>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span id="sideStatus">Checking system…</span><span class="version">v1.0</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="mobile-brand">NEXORA <span>AI</span></div>
+        <div class="top-right"><span class="online-pill"><i></i> SYSTEM ONLINE</span><div class="avatar">N</div></div>
+      </header>
+
+      <section class="view active" id="chatView">
+        <div class="welcome" id="welcome">
+          <div class="eyebrow"><span class="spark">✦</span> THE NEXT GENERATION AI</div>
+          <h1>Think beyond.<br><span>Create without limits.</span></h1>
+          <p>One workspace for ideas, code, research, and creativity.</p>
+          <div class="quick-grid">
+            <button class="quick-card" data-prompt="Bantu aku membuat sebuah ide proyek teknologi yang keren."><b>✧ Explore ideas</b><small>Turn a thought into a plan</small></button>
+            <button class="quick-card" data-prompt="Buatkan contoh kode HTML, CSS, dan JavaScript untuk website modern."><b>⌘ Build with code</b><small>Develop and debug faster</small></button>
+            <button class="quick-card" data-prompt="Jelaskan sebuah topik secara mendalam dan terstruktur."><b>◎ Learn something</b><small>Understand complex topics</small></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+        <div class="composer-wrap">
+          <div class="composer-tools">
+            <label class="mode-label" for="modeSelect">MODE</label>
+            <select id="modeSelect">
+              <option>Auto</option><option>Fast</option><option>Deep</option>
+              <option>Coding</option><option>Creative</option><option>Research</option>
+            </select>
+            <span class="model-label">NEXORA CORE</span>
+          </div>
+          <form class="composer" id="chatForm">
+            <textarea id="promptInput" rows="1" placeholder="Ask NEXORA anything…" required></textarea>
+            <button class="send-btn" type="submit" aria-label="Send message">↑</button>
+          </form>
+          <div class="disclaimer">NEXORA AI can make mistakes. Check important information.</div>
+        </div>
+      </section>
+
+      <section class="view image-view" id="imageView">
+        <div class="image-heading"><div class="eyebrow">✦ CREATIVE WORKSPACE</div><h1>Image <span>Studio.</span></h1><p>Turn your imagination into visual concepts.</p></div>
+        <form id="imageForm" class="image-form">
+          <label for="imagePrompt">DESCRIBE YOUR IMAGE</label>
+          <textarea id="imagePrompt" rows="4" placeholder="A beautiful landscape at golden hour, cinematic lighting…"></textarea>
+          <div class="image-form-bottom"><span>1024 × 1024 · AI image generation</span><button class="primary-btn" type="submit">Generate image <b>↗</b></button></div>
+        </form>
+        <div id="imageResult" class="image-result"><div class="image-placeholder">▧<span>Your creation will appear here</span></div></div>
+      </section>
+      <footer>POWERED BY NEXORA CORE <span>DESIGNED TO THINK DIFFERENTLY</span></footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
